@@ -1,5 +1,5 @@
 {% set name = "types-pywin32" %}
-{% set version = "312.0.0.20261215" %}
+{% set version = "312.0.0.20261220" %}
 {% set python_min = "3.10" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: faa84d49922825d51d9bb8b1c18f1c5fa95170245ad5789be0f90708731dc755
+  sha256: 7814ef8c6cdc34ceee1737b85573250ebb1e8e2a99d9b228cddb3e8398d9356d
 
 build:
   noarch: python
